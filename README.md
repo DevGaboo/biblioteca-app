@@ -1,7 +1,7 @@
 # Biblioteca App
 
-Esto es un sistema de gestion de biblioteca desarrollado en Java con PostgreSQL como proyecto academico durante el 2do año del ciclo DAM (Desarrollo de Aplicaciones Multiplataforma).
- 
+Esto es un sistema de gestion de biblioteca desarrollado en Java con PostgreSQL como proyecto academico personal durante el 2do año del ciclo DAM (Desarrollo de Aplicaciones Multiplataforma). Tiene como finalidad asentar la arquitectura de separación de capas separando responsabilidades. 
+   
 
 ## Tecnologias
 - Java 17
