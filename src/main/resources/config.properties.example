@@ -1,0 +1,8 @@
+
+:)
+
+# Configuracion de la base de datos
+# Copiar este archivo a config.properties y rellenar con los valores reales
+db.url=jdbc:postgresql://localhost:5432/biblioteca
+db.user=postgres
+db.password=tu_password_aqui
